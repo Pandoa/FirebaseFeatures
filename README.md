@@ -27,6 +27,15 @@ The plugin can be downloaded from [this link](https://www.fab.com/listings/feaef
 - [Troubleshooting](https://pandoa.github.io/FirebaseFeatures/troubleshoting)
 
 
+## Agent Skill
+
+Install the Unreal Engine Firebase Features skill for your AI coding agent:
+
+```bash
+npx skills add Pandoa/FirebaseFeatures --skill unreal-engine-firebase
+```
+
+
 
 <!--backlinks-->
 
