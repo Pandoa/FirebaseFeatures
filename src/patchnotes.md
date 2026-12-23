@@ -44,6 +44,17 @@ section.content ul > li > ul {
 }
 </style>
 
+
+### `1.8.15`
+<ul>
+<li class="new">
+Add support for Unreal Engine 5.9
+</li>
+<li>
+Bump Google Mobile Ads SDK version to support the latest Play Store requirements.
+</li>
+</ul>
+
 ### `1.8.10` - `1.8.14`
 <ul>
 <li class="new">

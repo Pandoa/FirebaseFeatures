@@ -80,6 +80,16 @@ Documentation also available in
 <div class="v-wrapper"><iframe title="Firebase auth guide video" src="https://www.youtube.com/embed/TyGt6ZA816E?rel=0" allowfullscreen></iframe></div>
 </div>
 
+<h2 style="text-align: center; margin-top: 80px;">Agent Skill</h2>
+<div class="faq-container" style="max-width: 860px; margin: 0 auto;">
+<div class="faq-box">
+<h4>Quick Install (AI Coding Assistants)</h4>
+<p>Install the <strong>Firebase Features</strong> skill (<code>.agents/skills/unreal-engine-firebase/</code>) from the root of your project:</p>
+<pre><code>npx skills add Pandoa/FirebaseFeatures --skill unreal-engine-firebase</code></pre>
+<p>Manual fallback: copy <code>.agents/skills/unreal-engine-firebase/</code> into your project&apos;s <code>.agents/skills/</code> folder, then reload your agent session.</p>
+</div>
+</div>
+
 <footer class="pro-footer">
 <h3 style="text-align: center; font-size: 2em;">Frequently Asked Questions</h3>
 <div class="faq-container">
